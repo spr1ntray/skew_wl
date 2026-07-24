@@ -43,8 +43,8 @@ python main.py
 | `input/telegram.txt` | нет | Telegram |
 
 **Минимум на аккаунт: email + proxy.**  
-Строка `i` во всех файлах — один профиль.  
-Если twitter/telegram короче — оставшиеся идут только с email+proxy.  
+Строка `i` во всех файлах - один профиль.  
+Если twitter/telegram короче - оставшиеся идут только с email+proxy.  
 Почта без прокси на своей строке пропускается.
 
 ### Формат proxy
@@ -56,7 +56,7 @@ ip:port:login:password
 
 ## Настройки
 
-`parameters.py` — потоки, задержки, ретраи.
+`parameters.py` - потоки, задержки, ретраи.
 
 ## Результаты
 
