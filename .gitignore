@@ -1,0 +1,18 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+.env
+.idea/
+.vscode/
+
+# runtime
+logs/*
+!logs/.gitkeep
+results/*
+!results/.gitkeep
+
+# never commit filled accounts
+# (templates stay tracked; real data stays local)
