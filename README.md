@@ -1,6 +1,6 @@
 # Skew Waitlist Registration
 
-Регистрация почт в waitlist **skew.trade**. Один режим — регистрация.
+Регистрация почт в waitlist **skew.trade**. Один режим регистрации.
 
 ## Установка (venv)
 
